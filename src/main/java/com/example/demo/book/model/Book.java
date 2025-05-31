@@ -20,9 +20,12 @@ public class Book {
 
     @Column(nullable = false)
     private String name;
+
     private String description;
+
     @Column(nullable = false)
     private Double price;
+
     @Column(nullable = false)
     private Long stock;
 
