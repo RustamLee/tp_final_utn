@@ -154,12 +154,12 @@ public class Book {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         Book book = (Book) o;
-        return Objects.equals(id, book.id) && Objects.equals(name, book.name) && Objects.equals(description, book.description) && Objects.equals(price, book.price) && Objects.equals(stock, book.stock) && Objects.equals(author, book.author) && Objects.equals(genres, book.genres) && Objects.equals(sales, book.sales) && Objects.equals(seller, book.seller) && Objects.equals(cartUser, book.cartUser);
+        return Objects.equals(name, book.name) && Objects.equals(description, book.description) && Objects.equals(author, book.author) && Objects.equals(genres, book.genres);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(id, name, description, price, stock, author, genres, sales, seller, cartUser);
+        return Objects.hash(name, description, author, genres);
     }
 
     @Override
@@ -172,9 +172,6 @@ public class Book {
                 ", stock=" + stock +
                 ", author=" + author +
                 ", genres=" + genres +
-                ", sales=" + sales +
-                ", seller=" + seller +
-                ", cartUser=" + cartUser +
                 '}';
     }
 }

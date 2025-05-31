@@ -2,7 +2,6 @@ package com.example.demo.author.model;
 
 import com.example.demo.book.model.Book;
 import jakarta.persistence.*;
-
 import java.sql.Date;
 import java.util.List;
 import java.util.Objects;

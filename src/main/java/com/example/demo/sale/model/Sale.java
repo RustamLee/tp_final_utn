@@ -12,11 +12,14 @@ import java.util.Objects;
 @Entity
 @Table(name = "sales")
 public class Sale {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     @Column(nullable = false)
     private Date date;
+
     @ManyToOne
     private User user;
 
