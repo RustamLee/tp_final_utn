@@ -54,7 +54,7 @@ public class GenreDTO {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         GenreDTO genreDTO = (GenreDTO) o;
-        return Objects.equals(id, genreDTO.id) && Objects.equals(name, genreDTO.name);
+        return Objects.equals(name, genreDTO.name) ;
     }
 
     @Override
