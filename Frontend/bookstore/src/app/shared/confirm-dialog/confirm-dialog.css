@@ -13,7 +13,6 @@
   color: #c62828;
 }
 
-/* Processing indicator shown while performing the payment */
 .processing {
   display: flex;
   align-items: center;
