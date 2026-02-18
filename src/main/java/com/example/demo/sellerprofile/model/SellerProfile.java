@@ -3,7 +3,6 @@ package com.example.demo.sellerprofile.model;
 import com.example.demo.book.model.Book;
 import com.example.demo.user.model.User;
 import jakarta.persistence.*;
-import org.springframework.data.relational.core.mapping.Table;
 
 import java.util.List;
 import java.util.Objects;
